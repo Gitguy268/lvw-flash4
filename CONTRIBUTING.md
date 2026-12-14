@@ -1,12 +1,12 @@
 # Contributing
 
-Thanks for helping with LvW-Flash4.
+Thanks for helping with LvW-Music-f4.
 
 By taking part you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Reporting a bug or asking for a feature
 
-Open an [issue](https://github.com/Gitguy268/lvw-flash4/issues/new/choose) and use the template. Report security problems privately: see [SECURITY.md](SECURITY.md).
+Open an [issue](https://github.com/Gitguy268/lvw-music-f4/issues/new/choose) and use the template. Report security problems privately: see [SECURITY.md](SECURITY.md).
 
 ## Making a change
 

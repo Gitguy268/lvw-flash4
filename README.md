@@ -1,10 +1,10 @@
 <div align="center">
 
-# LvW-Flash4
+# LvW-Music-f4
 
 A 4-step DiT for ACE Music v1 Flash. It renders each 30.72 s window in 4 model passes instead of 16, trained on a MacBook Air M4.
 
-[Model](https://huggingface.co/Lucasgitguy-co/LvW-Flash4-DiT) · [Results](#results) · [Use it](#use-it) · [Train it yourself](#train-it-yourself)
+[Model](https://huggingface.co/Lucasgitguy-co/LvW-Music-f4) · [Results](#results) · [Use it](#use-it) · [Train it yourself](#train-it-yourself)
 
 ![License](https://img.shields.io/badge/code-Apache--2.0-blue) ![Weights](https://img.shields.io/badge/weights-ACE%20Music%20v1%20Flash%20Community%20License-orange) ![Gate](https://img.shields.io/badge/release%20gate-passed-brightgreen) ![DiT](https://img.shields.io/badge/DiT%20passes-4%20instead%20of%2016-informational)
 
@@ -23,11 +23,11 @@ Not affiliated with or endorsed by ACE Music or TimeDomain, Inc.
 | Upstream AB3, 16 intervals (teacher) | 17 | 0 | 0 | 28.6 |
 | Upstream AB3, 7 intervals | 8 | 0.079 | 2.48 dB | 14.5 |
 | Upstream Euler, 4 steps | 4 | 0.220 | 4.49 dB | 7.1 |
-| LvW-Flash4, 4 steps | 4 | 0.134 | 3.13 dB | 7.2 |
+| LvW-Music-f4, 4 steps | 4 | 0.134 | 3.13 dB | 7.2 |
 
 The gate was set before training: the student must be at least 20% closer to the teacher than plain 4-step Euler in spectral distance, and closer in latent error. It is 30% closer, so it passed. It is not as close as 8 passes of the original. Continuation windows, which carry on from the audio before them, are worse than first windows (3.32 dB against 2.75 dB).
 
-A whole 52 s song through the streaming pipeline (held-out prompt 006, same seed, so the same music tokens): 3.47 dB from the teacher's song, where two unrelated songs are 12.6 dB apart. The song took 1 min 42 s instead of about 3 min. Both versions are on the [model page](https://huggingface.co/Lucasgitguy-co/LvW-Flash4-DiT/tree/main/samples).
+A whole 52 s song through the streaming pipeline (held-out prompt 006, same seed, so the same music tokens): 3.47 dB from the teacher's song, where two unrelated songs are 12.6 dB apart. The song took 1 min 42 s instead of about 3 min. Both versions are on the [model page](https://huggingface.co/Lucasgitguy-co/LvW-Music-f4/tree/main/samples).
 
 <details>
 <summary>PyTorch on Metal: torch.compile and float16</summary>
@@ -38,8 +38,8 @@ A whole 52 s song through the streaming pipeline (held-out prompt 006, same seed
 | --- | --- | ---: | ---: | ---: |
 | Upstream AB3 | eager bfloat16 | 16 | 31.7 | |
 | Upstream AB3 | eager float16 | 16 | 32.2 | 1.2% |
-| LvW-Flash4 | eager bfloat16 | 4 | 8.0 | |
-| LvW-Flash4 | eager float16 | 4 | 7.9 | 0.7% |
+| LvW-Music-f4 | eager bfloat16 | 4 | 8.0 | |
+| LvW-Music-f4 | eager float16 | 4 | 7.9 | 0.7% |
 
 `torch.compile` does not run on MPS here: TorchInductor writes a Metal kernel that fails to compile (`InductorError: SyntaxError`), for both models. float16 is no faster than bfloat16 on this GPU. On Apple silicon the speed comes from fewer passes.
 
@@ -62,14 +62,14 @@ On NVIDIA, upstream already compiles the DiT with TorchInductor when `ACEMUSIC_C
 Install ACE Music v1 Flash and its models as its [install guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md) says. Then fetch this DiT:
 
 ```sh
-hf download Lucasgitguy-co/LvW-Flash4-DiT --include "dit/*" --local-dir lvw-flash4
+hf download Lucasgitguy-co/LvW-Music-f4 --include "dit/*" --local-dir lvw-music-f4
 ```
 
-Use `lvw-flash4/dit` in place of the `dit` folder in your models folder and ask for 4 Euler steps. Over the HTTP API that is `"sampler": "euler", "steps": 4` in the request. With the upstream Python command line, which always asks for AB3, the hook in this repository sets the solver:
+Use `lvw-music-f4/dit` in place of the `dit` folder in your models folder and ask for 4 Euler steps. Over the HTTP API that is `"sampler": "euler", "steps": 4` in the request. With the upstream Python command line, which always asks for AB3, the hook in this repository sets the solver:
 
 ```sh
-PYTHONPATH=path/to/lvw-flash4/hook AFT_STEPS=4 AFT_SAMPLER=euler \
-  python -m acemusic.generate --dit lvw-flash4/dit --caption "..." --lyrics "..." --out runs
+PYTHONPATH=path/to/lvw-music-f4/hook AFT_STEPS=4 AFT_SAMPLER=euler \
+  python -m acemusic.generate --dit lvw-music-f4/dit --caption "..." --lyrics "..." --out runs
 ```
 
 The hook can also add the adapter at load time instead of using the merged folder: `AFT_LORA=adapter.safetensors` with the original `dit`. Only the MLX backend reads the hook; PyTorch needs the merged folder.

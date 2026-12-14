@@ -4,7 +4,7 @@
 
 Please report security problems privately, not in a public issue.
 
-Use GitHub's private reporting form: <https://github.com/Gitguy268/lvw-flash4/security/advisories/new>
+Use GitHub's private reporting form: <https://github.com/Gitguy268/lvw-music-f4/security/advisories/new>
 
 Say what you found, how to reproduce it, and your OS. You should get a reply within a week. Please give the fix time to ship before you publish details.
 

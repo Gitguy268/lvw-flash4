@@ -29,4 +29,4 @@ Mac (M4, 16 GB), store on SDrive, publish code on GitHub and weights on Hugging 
   Continuation windows 3.32 dB vs first 2.75. MLX 7.2 s vs teacher 28.6 s per window.
 - Bench (PyTorch MPS): teacher 31.7 s, student 8.0 s; torch.compile fails on MPS (Inductor Metal SyntaxError);
   fp16 no faster. Whole song via pipeline with merged/dit: 1:42 vs ~3:00, 3.47 dB from the teacher's song.
-- Published: GitHub Gitguy268/lvw-flash4 (public). HF Lucasgitguy-co/LvW-Flash4-DiT (public, 2026-12-14): adapter, merged dit/, card, scores, samples; sizes checked against local.
+- Published: GitHub Gitguy268/lvw-music-f4 (public). HF Lucasgitguy-co/LvW-Music-f4 (public, 2026-12-14): adapter, merged dit/, card, scores, samples; sizes checked against local.
