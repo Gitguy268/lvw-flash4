@@ -1,0 +1,14 @@
+LvW-Flash4
+Copyright 2026 Lucas Van De Weerd (GitHub: Gitguy268, Hugging Face: Lucasgitguy-co)
+Not affiliated with or endorsed by ACE Music or TimeDomain, Inc.
+
+The code in this repository (hook/, *.py) is licensed under the Apache License 2.0 (LICENSE).
+
+The trained adapter and merged DiT weights published on Hugging Face are Model Derivatives of
+ACE Music v1 Flash and are distributed under the ACE Music v1 Flash Community License Agreement
+(LICENSE-MODEL), not under Apache-2.0.
+
+ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.
+
+ACE Music: https://acemusic.ai
+Upstream code (Apache-2.0): https://github.com/ACE-Music/ACE-Music-V1-Flash

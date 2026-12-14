@@ -1,0 +1,14 @@
+._*
+.DS_Store
+__pycache__/
+upstream/
+models/
+data/
+ckpt/
+logs/
+merged/
+results/listen/
+release/
+results/student-song/
+results/student-song-times.jsonl
+results/samples/

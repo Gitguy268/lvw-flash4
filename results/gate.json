@@ -1,0 +1,696 @@
+{
+ "euler-4": {
+  "nfe": 4,
+  "latent": 0.22007598293324312,
+  "lsd": 4.486495733261108,
+  "lsd_continuation": 4.570145279169083,
+  "seconds_768": 7.139060396000787,
+  "rows": [
+   {
+    "window": "win-30c20c02206a309b-cb6688aa-5",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 6.8845988330031105,
+    "latent": 0.1849924921989441,
+    "lsd": 4.3599419593811035
+   },
+   {
+    "window": "win-30c20c02206a309b-d8efc794-5",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.82211558400013,
+    "latent": 0.333927184343338,
+    "lsd": 6.240702152252197
+   },
+   {
+    "window": "win-30c20c02206a309b-fe5f9452-5",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.780464499999653,
+    "latent": 0.21946288645267487,
+    "lsd": 4.344494342803955
+   },
+   {
+    "window": "win-5b85ee4847d4f877-57436c3c-180",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 4.943774165996729,
+    "latent": 0.22339481115341187,
+    "lsd": 3.7070677280426025
+   },
+   {
+    "window": "win-5b85ee4847d4f877-8bdff4f4-180",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 4.737829209003394,
+    "latent": 0.20399440824985504,
+    "lsd": 4.009989261627197
+   },
+   {
+    "window": "win-5b85ee4847d4f877-af79ca63-180",
+    "continuation": true,
+    "frames": 270,
+    "nfe": 4,
+    "seconds": 4.795519874998718,
+    "latent": 0.23662680387496948,
+    "lsd": 2.764272689819336
+   },
+   {
+    "window": "win-5f391d4c13b59df4-167a36fc-155",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.300225292001414,
+    "latent": 0.2244323343038559,
+    "lsd": 3.489769220352173
+   },
+   {
+    "window": "win-5f391d4c13b59df4-51d54867-155",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.826933750002354,
+    "latent": 0.35313180088996887,
+    "lsd": 6.8790602684021
+   },
+   {
+    "window": "win-5f391d4c13b59df4-fc29f89c-155",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.422141500002908,
+    "latent": 0.18165777623653412,
+    "lsd": 4.370952129364014
+   },
+   {
+    "window": "win-662c4ac431b3549d-22a4df84-30",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.554362042003049,
+    "latent": 0.18726986646652222,
+    "lsd": 4.710727214813232
+   },
+   {
+    "window": "win-662c4ac431b3549d-50d0fdea-30",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 6.956237957998383,
+    "latent": 0.17716477811336517,
+    "lsd": 4.70209264755249
+   },
+   {
+    "window": "win-662c4ac431b3549d-5124fa2e-30",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.844741624998278,
+    "latent": 0.20639009773731232,
+    "lsd": 5.032587051391602
+   },
+   {
+    "window": "win-702cf38fbb0470f1-404ec19f-105",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 8.685353332999512,
+    "latent": 0.20372921228408813,
+    "lsd": 5.280789852142334
+   },
+   {
+    "window": "win-702cf38fbb0470f1-a4d6ab21-105",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 8.660710333002498,
+    "latent": 0.3024037480354309,
+    "lsd": 6.153448581695557
+   },
+   {
+    "window": "win-702cf38fbb0470f1-ec90389e-105",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 8.594288749998668,
+    "latent": 0.17939601838588715,
+    "lsd": 4.6683807373046875
+   },
+   {
+    "window": "win-a348de8e43ab90c3-45726d97-80",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.896179999999731,
+    "latent": 0.1640399545431137,
+    "lsd": 4.329626560211182
+   },
+   {
+    "window": "win-a348de8e43ab90c3-64da692a-80",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.8383523330012395,
+    "latent": 0.197025865316391,
+    "lsd": 4.058955669403076
+   },
+   {
+    "window": "win-a348de8e43ab90c3-c3e546a8-80",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.81533374999708,
+    "latent": 0.20198632776737213,
+    "lsd": 4.693757057189941
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-5a77a3c4-130",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.559850707999431,
+    "latent": 0.22462722659111023,
+    "lsd": 3.9076507091522217
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-b47b2403-130",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.626532542002678,
+    "latent": 0.21386104822158813,
+    "lsd": 3.4990947246551514
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-dabede9f-130",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.606143749999319,
+    "latent": 0.1899758279323578,
+    "lsd": 2.1311705112457275
+   },
+   {
+    "window": "win-d47d3622d93b888a-0189e963-55",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.976700957999128,
+    "latent": 0.2568782866001129,
+    "lsd": 3.8595998287200928
+   },
+   {
+    "window": "win-d47d3622d93b888a-08a7b939-55",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.977895500000159,
+    "latent": 0.21056249737739563,
+    "lsd": 5.104312419891357
+   },
+   {
+    "window": "win-d47d3622d93b888a-3b81da9a-55",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.068692957996973,
+    "latent": 0.2048923373222351,
+    "lsd": 5.3774542808532715
+   }
+  ]
+ },
+ "ab3-8nfe": {
+  "nfe": 8,
+  "latent": 0.07885435999681552,
+  "lsd": 2.484216575821241,
+  "lsd_continuation": 2.5150682032108307,
+  "seconds_768": 14.46976831199936,
+  "rows": [
+   {
+    "window": "win-30c20c02206a309b-cb6688aa-5",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 13.321894749999046,
+    "latent": 0.06763457506895065,
+    "lsd": 2.3574624061584473
+   },
+   {
+    "window": "win-30c20c02206a309b-d8efc794-5",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 13.258580790999986,
+    "latent": 0.07113388180732727,
+    "lsd": 2.631157875061035
+   },
+   {
+    "window": "win-30c20c02206a309b-fe5f9452-5",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 12.996108874998754,
+    "latent": 0.0719977617263794,
+    "lsd": 2.5979983806610107
+   },
+   {
+    "window": "win-5b85ee4847d4f877-57436c3c-180",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 9.249266833998263,
+    "latent": 0.07325930893421173,
+    "lsd": 2.0080676078796387
+   },
+   {
+    "window": "win-5b85ee4847d4f877-8bdff4f4-180",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 9.636948125000345,
+    "latent": 0.07420460134744644,
+    "lsd": 2.3339974880218506
+   },
+   {
+    "window": "win-5b85ee4847d4f877-af79ca63-180",
+    "continuation": true,
+    "frames": 270,
+    "nfe": 8,
+    "seconds": 9.839564041001722,
+    "latent": 0.07594732940196991,
+    "lsd": 1.5328770875930786
+   },
+   {
+    "window": "win-5f391d4c13b59df4-167a36fc-155",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 14.56667458299853,
+    "latent": 0.07505069673061371,
+    "lsd": 1.9751495122909546
+   },
+   {
+    "window": "win-5f391d4c13b59df4-51d54867-155",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 14.687798124999972,
+    "latent": 0.16202199459075928,
+    "lsd": 3.5568573474884033
+   },
+   {
+    "window": "win-5f391d4c13b59df4-fc29f89c-155",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 14.651428583998495,
+    "latent": 0.07916630804538727,
+    "lsd": 2.7414028644561768
+   },
+   {
+    "window": "win-662c4ac431b3549d-22a4df84-30",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 13.422997625002608,
+    "latent": 0.06940510869026184,
+    "lsd": 2.7215166091918945
+   },
+   {
+    "window": "win-662c4ac431b3549d-50d0fdea-30",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 13.354848749997473,
+    "latent": 0.08077148348093033,
+    "lsd": 2.9823434352874756
+   },
+   {
+    "window": "win-662c4ac431b3549d-5124fa2e-30",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 13.328266290998727,
+    "latent": 0.0774158239364624,
+    "lsd": 2.972931146621704
+   },
+   {
+    "window": "win-702cf38fbb0470f1-404ec19f-105",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 16.981986374998087,
+    "latent": 0.07124464958906174,
+    "lsd": 2.8220813274383545
+   },
+   {
+    "window": "win-702cf38fbb0470f1-a4d6ab21-105",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 16.914334458000667,
+    "latent": 0.09736501425504684,
+    "lsd": 3.2078378200531006
+   },
+   {
+    "window": "win-702cf38fbb0470f1-ec90389e-105",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 17.051602457999252,
+    "latent": 0.06909406185150146,
+    "lsd": 2.546546697616577
+   },
+   {
+    "window": "win-a348de8e43ab90c3-45726d97-80",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 15.615913875000842,
+    "latent": 0.06905776262283325,
+    "lsd": 2.5816543102264404
+   },
+   {
+    "window": "win-a348de8e43ab90c3-64da692a-80",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 15.545086207999702,
+    "latent": 0.07263921201229095,
+    "lsd": 2.3240530490875244
+   },
+   {
+    "window": "win-a348de8e43ab90c3-c3e546a8-80",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 15.532538583000132,
+    "latent": 0.0669020339846611,
+    "lsd": 2.7532501220703125
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-5a77a3c4-130",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 15.037805624997418,
+    "latent": 0.0804881900548935,
+    "lsd": 2.030851125717163
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-b47b2403-130",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 15.177283416000137,
+    "latent": 0.07814224064350128,
+    "lsd": 1.6814937591552734
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-dabede9f-130",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 15.180104374998336,
+    "latent": 0.08045866340398788,
+    "lsd": 1.2757083177566528
+   },
+   {
+    "window": "win-d47d3622d93b888a-0189e963-55",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 14.37286204100019,
+    "latent": 0.08159267902374268,
+    "lsd": 2.2632179260253906
+   },
+   {
+    "window": "win-d47d3622d93b888a-08a7b939-55",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 8,
+    "seconds": 13.945570084000792,
+    "latent": 0.0742141604423523,
+    "lsd": 2.9249260425567627
+   },
+   {
+    "window": "win-d47d3622d93b888a-3b81da9a-55",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 8,
+    "seconds": 13.879038791998028,
+    "latent": 0.07329709827899933,
+    "lsd": 2.7978155612945557
+   }
+  ]
+ },
+ "student-4": {
+  "nfe": 4,
+  "latent": 0.13430503538499275,
+  "lsd": 3.1264487306276956,
+  "lsd_continuation": 3.3170097023248672,
+  "seconds_768": 7.211482707998584,
+  "rows": [
+   {
+    "window": "win-30c20c02206a309b-cb6688aa-5",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 6.411182792002364,
+    "latent": 0.13416360318660736,
+    "lsd": 3.533266305923462
+   },
+   {
+    "window": "win-30c20c02206a309b-d8efc794-5",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.30414758400002,
+    "latent": 0.27969828248023987,
+    "lsd": 5.296270847320557
+   },
+   {
+    "window": "win-30c20c02206a309b-fe5f9452-5",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.5547272080002585,
+    "latent": 0.11927565932273865,
+    "lsd": 2.6683826446533203
+   },
+   {
+    "window": "win-5b85ee4847d4f877-57436c3c-180",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 4.466577167000651,
+    "latent": 0.14303043484687805,
+    "lsd": 2.759413480758667
+   },
+   {
+    "window": "win-5b85ee4847d4f877-8bdff4f4-180",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 4.626014833000227,
+    "latent": 0.1044124886393547,
+    "lsd": 2.593095541000366
+   },
+   {
+    "window": "win-5b85ee4847d4f877-af79ca63-180",
+    "continuation": true,
+    "frames": 270,
+    "nfe": 4,
+    "seconds": 4.732589667000866,
+    "latent": 0.11031873524188995,
+    "lsd": 1.5374693870544434
+   },
+   {
+    "window": "win-5f391d4c13b59df4-167a36fc-155",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.246706875001109,
+    "latent": 0.11376623064279556,
+    "lsd": 2.06461763381958
+   },
+   {
+    "window": "win-5f391d4c13b59df4-51d54867-155",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.409500208999816,
+    "latent": 0.4412819445133209,
+    "lsd": 8.487977027893066
+   },
+   {
+    "window": "win-5f391d4c13b59df4-fc29f89c-155",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.610772959000315,
+    "latent": 0.29703468084335327,
+    "lsd": 4.960245609283447
+   },
+   {
+    "window": "win-662c4ac431b3549d-22a4df84-30",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.9076819170004455,
+    "latent": 0.07663728296756744,
+    "lsd": 2.7018184661865234
+   },
+   {
+    "window": "win-662c4ac431b3549d-50d0fdea-30",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 6.90655762499955,
+    "latent": 0.08711624145507812,
+    "lsd": 3.3245456218719482
+   },
+   {
+    "window": "win-662c4ac431b3549d-5124fa2e-30",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 6.889322584000183,
+    "latent": 0.09336722642183304,
+    "lsd": 3.261157274246216
+   },
+   {
+    "window": "win-702cf38fbb0470f1-404ec19f-105",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 8.798576041997876,
+    "latent": 0.08082392066717148,
+    "lsd": 2.7778208255767822
+   },
+   {
+    "window": "win-702cf38fbb0470f1-a4d6ab21-105",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 8.798124207998626,
+    "latent": 0.16819976270198822,
+    "lsd": 4.024667739868164
+   },
+   {
+    "window": "win-702cf38fbb0470f1-ec90389e-105",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 8.752973791004479,
+    "latent": 0.08297736197710037,
+    "lsd": 2.581254243850708
+   },
+   {
+    "window": "win-a348de8e43ab90c3-45726d97-80",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 8.076185375000932,
+    "latent": 0.09289639443159103,
+    "lsd": 2.86788010597229
+   },
+   {
+    "window": "win-a348de8e43ab90c3-64da692a-80",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 8.105030833001365,
+    "latent": 0.12319669127464294,
+    "lsd": 2.644836187362671
+   },
+   {
+    "window": "win-a348de8e43ab90c3-c3e546a8-80",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.971064999997907,
+    "latent": 0.09849835187196732,
+    "lsd": 2.9323577880859375
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-5a77a3c4-130",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.743470875000639,
+    "latent": 0.09972360730171204,
+    "lsd": 2.3108699321746826
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-b47b2403-130",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.740266084001632,
+    "latent": 0.09667845815420151,
+    "lsd": 2.2462451457977295
+   },
+   {
+    "window": "win-abc7c9a8217eaf2b-dabede9f-130",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.705502083997999,
+    "latent": 0.08220577239990234,
+    "lsd": 1.1807875633239746
+   },
+   {
+    "window": "win-d47d3622d93b888a-0189e963-55",
+    "continuation": false,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.124179833001108,
+    "latent": 0.11023630946874619,
+    "lsd": 2.2286694049835205
+   },
+   {
+    "window": "win-d47d3622d93b888a-08a7b939-55",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 4,
+    "seconds": 7.176258540996059,
+    "latent": 0.09546088427305222,
+    "lsd": 3.032907485961914
+   },
+   {
+    "window": "win-d47d3622d93b888a-3b81da9a-55",
+    "continuation": true,
+    "frames": 276,
+    "nfe": 4,
+    "seconds": 7.142326500004856,
+    "latent": 0.0923205241560936,
+    "lsd": 3.0182132720947266
+   }
+  ]
+ },
+ "teacher-replay": {
+  "nfe": 17,
+  "latent": 0.0,
+  "lsd": null,
+  "lsd_continuation": null,
+  "seconds_768": 28.636900750003406,
+  "rows": [
+   {
+    "window": "win-30c20c02206a309b-d8efc794-5",
+    "continuation": true,
+    "frames": 768,
+    "nfe": 17,
+    "seconds": 28.636900750003406,
+    "latent": 0.0
+   }
+  ]
+ },
+ "pass": true,
+ "adapter": "ckpt/adapter-01000.safetensors"
+}

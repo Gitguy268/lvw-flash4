@@ -1,0 +1,49 @@
+{
+ "device": "mps",
+ "torch": "2.15.0",
+ "window": "win-30c20c02206a309b-d8efc794-5.npz",
+ "rows": [
+  {
+   "weights": "teacher",
+   "variant": "eager-bf16",
+   "nfe": 16,
+   "seconds": 31.741,
+   "err_vs_eager": 0.0,
+   "finite": true
+  },
+  {
+   "weights": "teacher",
+   "variant": "compile-bf16",
+   "error": "InductorError: SyntaxError: failed to compile #include <c10/metal/error.h>\n#include <c10/metal/reduction_utils.h>\n#include <c10/metal/utils.h>\n\n\n    [[max_total_threads_per_threadgroup(1024)]]\n    kernel void genera"
+  },
+  {
+   "weights": "teacher",
+   "variant": "eager-fp16",
+   "nfe": 16,
+   "seconds": 32.197,
+   "err_vs_eager": 0.012023436836898327,
+   "finite": true
+  },
+  {
+   "weights": "student",
+   "variant": "eager-bf16",
+   "nfe": 4,
+   "seconds": 7.969,
+   "err_vs_eager": 0.0,
+   "finite": true
+  },
+  {
+   "weights": "student",
+   "variant": "compile-bf16",
+   "error": "InductorError: SyntaxError: failed to compile #include <c10/metal/error.h>\n#include <c10/metal/reduction_utils.h>\n#include <c10/metal/utils.h>\n\n\n    [[max_total_threads_per_threadgroup(1024)]]\n    kernel void genera"
+  },
+  {
+   "weights": "student",
+   "variant": "eager-fp16",
+   "nfe": 4,
+   "seconds": 7.874,
+   "err_vs_eager": 0.007344335317611694,
+   "finite": true
+  }
+ ]
+}
